@@ -56,7 +56,7 @@ DUNGEON_LOOT = re.compile(
     r"<h2\b[^>]*>\s*Loot from the dungeon\s*</h2>(.*?)(?=<h2\b|\Z)", re.I | re.S)
 BOSS_HEADING = re.compile(r"<h3\b[^>]*>\s*\d+\.\s*(.*?)\s*</h3>", re.I | re.S)
 ITEM_ROW = re.compile(
-    r'<li\b[^>]*>\s*<a\b[^>]*href="/item/(\d+)"[^>]*>(.*?)</a>(.*?)</li>', re.I | re.S)
+    r'<li\b[^>]*>\s*<a\b[^>]*href="/item/(\d+)(?:-[a-z0-9-]+)?"[^>]*>(.*?)</a>(.*?)</li>', re.I | re.S)
 DROP_RATE = re.compile(r"dropped in (\d+) of (\d+) kills", re.I)
 
 
